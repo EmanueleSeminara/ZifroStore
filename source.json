@@ -1,0 +1,25 @@
+{
+    "name": "Test Store",
+    "apps": [
+        {
+            "name": "Mikesthenics",
+            "bundleIdentifier": "it.s2web.mikesthenics",
+            "developerName": "S2Web",
+            "localizedDescription": "Test App.",
+            "iconURL": "https://raw.githubusercontent.com/USERNAME/REPO/main/icon.png",
+            "versions": [
+                {
+                    "version": "1.0.0",
+                    "buildVersion": "1",
+                    "date": "2025-01-01",
+                    "downloadURL": "https://example.com/app.ipa"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {}
+            }
+        }
+    ],
+    "news": []
+}
