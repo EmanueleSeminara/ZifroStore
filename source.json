@@ -1,25 +1,34 @@
 {
-    "name": "Test Store",
-    "apps": [
+  "name": "Mikesthenics Store",
+  "subtitle": "Test Store",
+  "description": "Store di test per Mikesthenics via AltStore PAL.",
+  "tintColor": "#007AFF",
+  "apps": [
+    {
+      "name": "Mikesthenics",
+      "bundleIdentifier": "it.s2web.mikesthenics",
+      "developerName": "S2Web",
+      "subtitle": "App ufficiale per le schede",
+      "localizedDescription": "Un generatore di schede personalizzate Mikesthenics.",
+      "iconURL": "https://raw.githubusercontent.com/USERNAME/REPO/main/icon.png",
+      "tintColor": "#007AFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
         {
-            "name": "Mikesthenics",
-            "bundleIdentifier": "it.s2web.mikesthenics",
-            "developerName": "S2Web",
-            "localizedDescription": "Test App.",
-            "iconURL": "https://raw.githubusercontent.com/USERNAME/REPO/main/icon.png",
-            "versions": [
-                {
-                    "version": "1.0.0",
-                    "buildVersion": "1",
-                    "date": "2025-01-01",
-                    "downloadURL": "https://example.com/app.ipa"
-                }
-            ],
-            "appPermissions": {
-                "entitlements": [],
-                "privacy": {}
-            }
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2025-01-01",
+          "downloadURL": "https://example.com/placeholder",
+          "size": 12345678,
+          "minOSVersion": "14.0"
         }
-    ],
-    "news": []
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
 }
